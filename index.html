@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post Detail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="/" class="brand-logo">DevInsights</a>
+    </div>
+  </header>
+
+  <main class="main-container">
+    
+   
+    <article id="post-container" class="card article-card">
+      <div id="post-loading" class="loading-state">Loading blog post...</div>
+      
+      <div id="post-content-wrapper" class="hidden">
+        <header class="article-header">
+          <h1 id="post-title" class="article-title"></h1>
+          <div class="article-meta">
+            <span>By <strong id="post-author"></strong></span>
+            <span class="dot-separator">•</span>
+            <time id="post-date"></time>
+          </div>
+        </header>
+
+        <div id="post-body" class="article-body"></div>
+
+        <div class="article-actions">
+          <button id="like-btn" class="like-button">
+            <span class="heart-icon">❤️</span> Like
+            <span id="like-count" class="like-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    
+    <section class="card comments-card">
+      <div class="comments-header">
+        <h2>Comments (<span id="comments-count">0</span>)</h2>
+      </div>
+
+      
+      <form id="comment-form" class="comment-form">
+        <div class="form-group">
+          <label for="comment-author">Your Name *</label>
+          <input type="text" id="comment-author" placeholder="e.g. Jane Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="comment-text">Comment *</label>
+          <textarea id="comment-text" rows="3" placeholder="Share your thoughts..." required></textarea>
+        </div>
+
+        <button type="submit" id="comment-submit-btn" class="btn btn-primary">
+          Post Comment
+        </button>
+      </form>
+
+      
+      <div id="comments-list" class="comments-list">
+        
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
